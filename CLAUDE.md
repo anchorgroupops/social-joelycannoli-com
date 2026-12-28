@@ -27,13 +27,13 @@ Nothing else exists on disk. Everything must be scaffolded from scratch.
 ## Working Rules
 1. **Scaffold before coding** — no source files exist; agree on stack and structure before writing any code
 2. **No remote configured** — set up `origin` before any `git push`; confirm target (GitHub/GitLab/etc.) with user first
-3. **Secrets via master env** — load secrets from `H:\AI\Secrets\.env.master.private`; never create or commit `.env` files in this repo
+3. **Secrets via master env** — load secrets from `~/.hermes/master.env`; never create or commit `.env` files in this repo
 4. **GitOps discipline** — all changes committed; never push to `main` without explicit user confirmation
-5. **AnchorGroup conventions** — follow patterns established in sibling AnchorGroup projects at `H:\AI\Projects\AnchorGroup\`
+5. **AnchorGroup conventions** — follow patterns established in sibling Anchor projects under `H:\Workspace\01-REAL-ESTATE-CORE\` and `03-CRM-AUTOMATIONS\`
 
 ## What NOT to Do
 - Do not push to `main` without confirmation — no remote is configured and none has been established
-- Do not commit `.env` or any secrets files — use `H:\AI\Secrets\.env.master.private`
+- Do not commit `.env` or any secrets files — use `~/.hermes/master.env`
 - Do not commit `node_modules`, `.venv`, or build artifacts
 - Do not assume any stack or framework — none has been chosen; confirm with user before scaffolding
 
